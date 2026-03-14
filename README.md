@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 🔭 **👋 Hi, I’m Faris Software Engineering student focused on Backend Development & AI Systems. - 🚀 Built Vaulter CLI (620+ npm downloads) - 🔧 Experienced with Node.js, FastAPI, PostgreSQL, React - 🧠 Interested in system design & scalable architectures - ⚡ Love building tools that developers actually use**
+- 🔭 **👋 Hi, I’m Faris Software Engineering student focused on Backend Development & AI Systems. - 🚀 Built Vaulter CLI (1200+ npm downloads) - 🔧 Experienced with Node.js, FastAPI, PostgreSQL, React - 🧠 Interested in system design & scalable architectures - ⚡ Love building tools that developers actually use**
 
 - 🌱 I’m currently learning **Databases**
 
